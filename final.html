@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Dos meses contigo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container fade">
+
+   <img src="img6.jpeg" class="hero final-img">
+
+    <p class="text">
+      No sé qué nos depare el futuro…<br><br>
+
+      Pero sí sé algo:<br>
+      hoy,<br>
+      mañana,<br>
+      y mientras me lo permitas…<br><br>
+
+      quiero caminar contigo.<br><br>
+
+      Gracias por estos dos meses.<br>
+      Gracias por tanto amor.
+    </p>
+
+
+<button class="btn" onclick="document.getElementById('musicFinal').play()">
+  🎧 Reproducir nuestra canción
+</button>
+
+<audio id="musicFinal">
+  <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+
+<button class="btn" onclick="mostrarSecreto()">
+  Hay algo más para ti 🤍
+</button>
+
+<p id="secreto" class="text" style="display:none;">
+  Amor…<br><br>
+
+  Si estás leyendo esto,<br>
+  es porque llegaste hasta el final.<br><br>
+
+  Y quiero que sepas algo:<br>
+  no estás aquí por casualidad.<br><br>
+
+  Eres un regalo en mi vida,<br>
+  y prometo cuidarte,<br>
+  respetarte,<br>
+  y amarte cada día mejor.
+</p>
+
+<script>
+  function mostrarSecreto() {
+    document.getElementById("secreto").style.display = "block";
+  }
+</script>
+
+    <h1>Te amo 💛</h1>
+
+ <button class="btn" onclick="cerrarRecuerdo()">
+  Cerrar este recuerdo 🤍
+</button>
+
+<script>
+  function cerrarRecuerdo() {
+    alert(
+      "Gracias por existir, amor.\n\n" +
+      "Este recuerdo se cierra aquí,\n" +
+      "pero lo nuestro continúa.\n\n" +
+      "Siempre contigo 💛"
+    );
+  }
+</script> 
+
+  </div>
+</body>
+</html>
